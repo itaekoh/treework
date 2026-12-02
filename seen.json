@@ -1,9 +1,9 @@
 {
-"count": 95,
+"count": 98,
 "health": {
 "gu-ddm-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -19,7 +19,7 @@
 },
 "gu-ddm-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -35,7 +35,7 @@
 },
 "gu-dobong": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 51,
 51,
@@ -51,7 +51,7 @@
 },
 "gu-dongjak": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 50,
 50,
@@ -66,10 +66,10 @@
 ]
 },
 "gu-ep-n": {
-"alerted": "2026-11-30",
+"alerted": "2026-12-02",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
-"err_at": "2026-11-30",
-"fails": 12,
+"err_at": "2026-12-02",
+"fails": 13,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -85,10 +85,10 @@
 ]
 },
 "gu-ep-r": {
-"alerted": "2026-11-30",
+"alerted": "2026-12-02",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
-"err_at": "2026-11-30",
-"fails": 12,
+"err_at": "2026-12-02",
+"fails": 13,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -105,7 +105,7 @@
 },
 "gu-gangbuk": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 51,
 51,
@@ -120,11 +120,8 @@
 ]
 },
 "gu-gangdong-n": {
-"alerted": "2026-11-30",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-11-30",
-"fails": 8,
-"ok": "2026-11-17",
+"fails": 0,
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -140,7 +137,7 @@
 },
 "gu-gangdong-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -156,7 +153,7 @@
 },
 "gu-gangnam": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 50,
 50,
@@ -171,7 +168,9 @@
 ]
 },
 "gu-gangseo-n": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-02",
+"fails": 1,
 "ok": "2026-11-30",
 "rows": [
 10,
@@ -187,7 +186,9 @@
 ]
 },
 "gu-gangseo-r": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-02",
+"fails": 1,
 "ok": "2026-11-30",
 "rows": [
 10,
@@ -204,7 +205,7 @@
 },
 "gu-geumcheon": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 51,
 51,
@@ -220,7 +221,7 @@
 },
 "gu-guro-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -236,7 +237,7 @@
 },
 "gu-guro-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -252,7 +253,7 @@
 },
 "gu-gwanak-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -268,7 +269,7 @@
 },
 "gu-gwanak-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -284,7 +285,7 @@
 },
 "gu-gwangjin-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -300,7 +301,7 @@
 },
 "gu-gwangjin-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -315,7 +316,9 @@
 ]
 },
 "gu-jongno-n": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-02",
+"fails": 1,
 "ok": "2026-11-30",
 "rows": [
 20,
@@ -331,7 +334,9 @@
 ]
 },
 "gu-jongno-r": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-02",
+"fails": 1,
 "ok": "2026-11-30",
 "rows": [
 10,
@@ -348,7 +353,7 @@
 },
 "gu-junggu-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -364,9 +369,8 @@
 },
 "gu-junggu-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
-12,
 12,
 12,
 12,
@@ -375,7 +379,8 @@
 12,
 12,
 12,
-12
+12,
+11
 ]
 },
 "gu-jungnang-r": {
@@ -387,7 +392,7 @@
 },
 "gu-mapo-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -403,7 +408,7 @@
 },
 "gu-nowon": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 51,
 51,
@@ -419,7 +424,7 @@
 },
 "gu-sdm-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -435,7 +440,7 @@
 },
 "gu-sdm-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -451,7 +456,7 @@
 },
 "gu-seocho": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 50,
 50,
@@ -467,7 +472,7 @@
 },
 "gu-seongdong-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -483,7 +488,7 @@
 },
 "gu-seongdong-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -499,7 +504,7 @@
 },
 "gu-songpa-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -515,7 +520,7 @@
 },
 "gu-songpa-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -531,7 +536,7 @@
 },
 "gu-yangcheon": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 50,
 50,
@@ -547,7 +552,7 @@
 },
 "gu-ydp-n": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -563,7 +568,7 @@
 },
 "gu-ydp-r": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 10,
 10,
@@ -578,10 +583,10 @@
 ]
 },
 "gu-yongsan-n": {
-"alerted": "2026-11-30",
+"alerted": "2026-12-02",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-"err_at": "2026-11-30",
-"fails": 72,
+"err_at": "2026-12-02",
+"fails": 73,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -598,9 +603,8 @@
 },
 "seoul-job-public": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
-76,
 78,
 78,
 86,
@@ -609,12 +613,13 @@
 87,
 93,
 90,
+90,
 90
 ]
 },
 "seoul-notice": {
 "fails": 0,
-"ok": "2026-11-30",
+"ok": "2026-12-02",
 "rows": [
 100,
 100,
@@ -768,6 +773,12 @@
 "s": "gu-gangnam",
 "t": "2026년 생태하천 유지관리분야 기간제근로자 추가채용 계획"
 },
+"44b5259d920e5bcb3d95": {
+"d": "2026-12-02",
+"l": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=94&nttNo=19280725&&pageUnit=10&key=5140&nttShowPd=100&pageIndex=1",
+"s": "gu-songpa-r",
+"t": "2027년 공원녹지 유지관리 기간제근로자 채용공고"
+},
 "4b7d9fc684e51c782f35": {
 "d": "2026-10-16",
 "l": "https://eminwon.seocho.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=46214&homepage_pbs_yn=Y&subCheck=Y",
@@ -786,6 +797,12 @@
 "s": "gu-songpa-n",
 "t": "서울특별시 송파구 가로수 조성 및 관리 조례 일부개정조례안 입법예고"
 },
+"56c292c90e3bbf9019af": {
+"d": "2026-12-02",
+"l": "http://nowon.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=24152&homepage_pbs_yn=Y&subCheck=Y",
+"s": "gu-nowon",
+"t": "2027년 노원구 푸른도시과 기간제근로자 채용 공고(2차)"
+},
 "57ff6153a731c0526753": {
 "d": "2026-11-12",
 "l": "https://www.gangdong.go.kr/web/newportal/notice/01/59335",
@@ -803,6 +820,12 @@
 "l": "https://www.junggu.seoul.kr/content.do?cmsid=14232&mode=view&cid=1473121012",
 "s": "gu-junggu-n",
 "t": "2026년「남산자락숲길 페스타」협찬사 모집 공고"
+},
+"5d5301569777cb40727a": {
+"d": "2026-12-02",
+"l": "http://nowon.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=24102&homepage_pbs_yn=Y&subCheck=Y",
+"s": "gu-nowon",
+"t": "서울특별시 노원구 정원지원센터 기간제근로자 채용공고"
 },
 "5ef9b23e19016bf88125": {
 "d": "2026-11-23",
@@ -1201,5 +1224,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-11-30T17:05:37+09:00"
+"updated_at": "2026-12-02T11:15:38+09:00"
 }
