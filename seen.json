@@ -2,7 +2,9 @@
 "count": 98,
 "health": {
 "gu-ddm-n": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonWebList.do?key=3291 (Caused by ConnectTimeoutError(<HTTPSConne",
+"err_at": "2026-12-03",
+"fails": 1,
 "ok": "2026-12-03",
 "rows": [
 10,
@@ -18,7 +20,9 @@
 ]
 },
 "gu-ddm-r": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttList.do?bbsNo=42&key=208 (Caused by ConnectTimeoutError(<HTTPSC",
+"err_at": "2026-12-03",
+"fails": 1,
 "ok": "2026-12-03",
 "rows": [
 10,
@@ -69,7 +73,7 @@
 "alerted": "2026-12-03",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-03",
-"fails": 15,
+"fails": 16,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -88,7 +92,7 @@
 "alerted": "2026-12-03",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-03",
-"fails": 15,
+"fails": 16,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -364,7 +368,6 @@
 "ok": "2026-12-03",
 "rows": [
 12,
-12,
 13,
 12,
 12,
@@ -372,7 +375,8 @@
 12,
 11,
 10,
-10
+10,
+11
 ]
 },
 "gu-jungnang-r": {
@@ -578,7 +582,7 @@
 "alerted": "2026-12-03",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-03",
-"fails": 75,
+"fails": 76,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -597,7 +601,6 @@
 "fails": 0,
 "ok": "2026-12-03",
 "rows": [
-86,
 89,
 90,
 87,
@@ -606,7 +609,8 @@
 90,
 90,
 88,
-88
+88,
+91
 ]
 },
 "seoul-notice": {
@@ -1216,5 +1220,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-03T12:48:41+09:00"
+"updated_at": "2026-12-03T16:11:01+09:00"
 }
