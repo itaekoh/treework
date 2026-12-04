@@ -69,7 +69,7 @@
 "alerted": "2026-12-04",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-04",
-"fails": 18,
+"fails": 19,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -88,7 +88,7 @@
 "alerted": "2026-12-04",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-04",
-"fails": 18,
+"fails": 19,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -120,11 +120,8 @@
 ]
 },
 "gu-gangdong-n": {
-"alerted": "2026-12-04",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-04",
-"fails": 2,
-"ok": "2026-12-03",
+"fails": 0,
+"ok": "2026-12-04",
 "rows": [
 10,
 10,
@@ -139,11 +136,8 @@
 ]
 },
 "gu-gangdong-r": {
-"alerted": "2026-12-04",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-04",
-"fails": 2,
-"ok": "2026-12-03",
+"fails": 0,
+"ok": "2026-12-04",
 "rows": [
 10,
 10,
@@ -286,11 +280,8 @@
 ]
 },
 "gu-gwangjin-n": {
-"alerted": "2026-12-04",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gwangjin.go.kr', port=443): Max retries exceeded with url: /portal/bbs/B0000378/list.do?menuNo=200192 (Caused by ConnectTimeoutError(<",
-"err_at": "2026-12-04",
-"fails": 2,
-"ok": "2026-12-03",
+"fails": 0,
+"ok": "2026-12-04",
 "rows": [
 10,
 10,
@@ -305,11 +296,8 @@
 ]
 },
 "gu-gwangjin-r": {
-"alerted": "2026-12-04",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gwangjin.go.kr', port=443): Max retries exceeded with url: /portal/bbs/B0000004/list.do?menuNo=200193 (Caused by ConnectTimeoutError(<",
-"err_at": "2026-12-04",
-"fails": 2,
-"ok": "2026-12-03",
+"fails": 0,
+"ok": "2026-12-04",
 "rows": [
 10,
 10,
@@ -378,11 +366,11 @@
 12,
 12,
 12,
+11,
+10,
+10,
+11,
 12,
-11,
-10,
-10,
-11,
 12,
 12
 ]
@@ -539,9 +527,7 @@
 ]
 },
 "gu-yangcheon": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='yangcheon.eminwon.seoul.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by Connec",
-"err_at": "2026-12-04",
-"fails": 1,
+"fails": 0,
 "ok": "2026-12-04",
 "rows": [
 50,
@@ -557,9 +543,7 @@
 ]
 },
 "gu-ydp-n": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=01&key=2851 (Caused by ConnectTimeoutError(<H",
-"err_at": "2026-12-04",
-"fails": 1,
+"fails": 0,
 "ok": "2026-12-04",
 "rows": [
 10,
@@ -575,9 +559,7 @@
 ]
 },
 "gu-ydp-r": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=03&key=5286 (Caused by ConnectTimeoutError(<H",
-"err_at": "2026-12-04",
-"fails": 1,
+"fails": 0,
 "ok": "2026-12-04",
 "rows": [
 10,
@@ -596,7 +578,7 @@
 "alerted": "2026-12-04",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-04",
-"fails": 78,
+"fails": 79,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -615,7 +597,6 @@
 "fails": 0,
 "ok": "2026-12-04",
 "rows": [
-87,
 93,
 90,
 90,
@@ -624,7 +605,8 @@
 88,
 91,
 88,
-87
+87,
+88
 ]
 },
 "seoul-notice": {
@@ -1240,5 +1222,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-04T12:19:31+09:00"
+"updated_at": "2026-12-04T14:14:19+09:00"
 }
