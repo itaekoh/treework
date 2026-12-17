@@ -1,11 +1,9 @@
 {
-"count": 114,
+"count": 115,
 "health": {
 "gu-ddm-n": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonWebList.do?key=3291 (Caused by ConnectTimeoutError(<HTTPSConne",
-"err_at": "2026-12-17",
-"fails": 1,
-"ok": "2026-12-16",
+"fails": 0,
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -20,10 +18,8 @@
 ]
 },
 "gu-ddm-r": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttList.do?bbsNo=42&key=208 (Caused by ConnectTimeoutError(<HTTPSC",
-"err_at": "2026-12-17",
-"fails": 1,
-"ok": "2026-12-16",
+"fails": 0,
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -73,7 +69,7 @@
 "alerted": "2026-12-17",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-17",
-"fails": 24,
+"fails": 25,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -92,7 +88,7 @@
 "alerted": "2026-12-17",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-17",
-"fails": 24,
+"fails": 25,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -367,7 +363,6 @@
 "fails": 0,
 "ok": "2026-12-17",
 "rows": [
-10,
 11,
 12,
 12,
@@ -376,6 +371,7 @@
 11,
 11,
 11,
+12,
 12
 ]
 },
@@ -582,7 +578,7 @@
 "alerted": "2026-12-17",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-17",
-"fails": 84,
+"fails": 85,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -601,7 +597,6 @@
 "fails": 0,
 "ok": "2026-12-17",
 "rows": [
-88,
 91,
 88,
 87,
@@ -610,7 +605,8 @@
 79,
 82,
 84,
-80
+80,
+87
 ]
 },
 "seoul-notice": {
@@ -1087,6 +1083,12 @@
 "s": "gu-gangnam",
 "t": "2026년 강남정원사 4기 수강생 모집 공고"
 },
+"b0005404c628e7b7ff3c": {
+"d": "2026-12-17",
+"l": "https://job.seoul.go.kr/hmpg/rmim/pjmg/pjmgDetail.do?pbc_recmnt_mng_no=62D0A7553E82026CE063C0A8A0288FBD",
+"s": "seoul-job-public",
+"t": "2027년 중부공원여가센터 기간제노동자 채용공고"
+},
 "b0685c80d2fd659de784": {
 "d": "2026-11-25",
 "l": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470983",
@@ -1316,5 +1318,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-17T14:47:13+09:00"
+"updated_at": "2026-12-17T17:27:46+09:00"
 }
