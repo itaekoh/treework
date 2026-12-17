@@ -1,8 +1,10 @@
 {
-"count": 110,
+"count": 114,
 "health": {
 "gu-ddm-n": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonWebList.do?key=3291 (Caused by ConnectTimeoutError(<HTTPSConne",
+"err_at": "2026-12-17",
+"fails": 1,
 "ok": "2026-12-16",
 "rows": [
 10,
@@ -18,7 +20,9 @@
 ]
 },
 "gu-ddm-r": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ddm.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttList.do?bbsNo=42&key=208 (Caused by ConnectTimeoutError(<HTTPSC",
+"err_at": "2026-12-17",
+"fails": 1,
 "ok": "2026-12-16",
 "rows": [
 10,
@@ -35,7 +39,7 @@
 },
 "gu-dobong": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 51,
 51,
@@ -51,7 +55,7 @@
 },
 "gu-dongjak": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 50,
 50,
@@ -66,10 +70,10 @@
 ]
 },
 "gu-ep-n": {
-"alerted": "2026-12-16",
+"alerted": "2026-12-17",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
-"err_at": "2026-12-16",
-"fails": 23,
+"err_at": "2026-12-17",
+"fails": 24,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -85,10 +89,10 @@
 ]
 },
 "gu-ep-r": {
-"alerted": "2026-12-16",
+"alerted": "2026-12-17",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
-"err_at": "2026-12-16",
-"fails": 23,
+"err_at": "2026-12-17",
+"fails": 24,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -105,7 +109,7 @@
 },
 "gu-gangbuk": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 51,
 51,
@@ -120,11 +124,8 @@
 ]
 },
 "gu-gangdong-n": {
-"alerted": "2026-12-16",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-16",
-"fails": 4,
-"ok": "2026-12-04",
+"fails": 0,
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -139,11 +140,8 @@
 ]
 },
 "gu-gangdong-r": {
-"alerted": "2026-12-16",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-16",
-"fails": 4,
-"ok": "2026-12-04",
+"fails": 0,
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -159,7 +157,7 @@
 },
 "gu-gangnam": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 50,
 50,
@@ -175,7 +173,7 @@
 },
 "gu-gangseo-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -191,7 +189,7 @@
 },
 "gu-gangseo-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -207,7 +205,7 @@
 },
 "gu-geumcheon": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 51,
 51,
@@ -223,7 +221,7 @@
 },
 "gu-guro-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -239,7 +237,7 @@
 },
 "gu-guro-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -255,7 +253,7 @@
 },
 "gu-gwanak-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -271,7 +269,7 @@
 },
 "gu-gwanak-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -287,7 +285,7 @@
 },
 "gu-gwangjin-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -303,7 +301,7 @@
 },
 "gu-gwangjin-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -319,7 +317,7 @@
 },
 "gu-jongno-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 20,
 20,
@@ -335,7 +333,7 @@
 },
 "gu-jongno-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -351,7 +349,7 @@
 },
 "gu-junggu-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -367,9 +365,8 @@
 },
 "gu-junggu-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
-10,
 10,
 11,
 12,
@@ -378,7 +375,8 @@
 13,
 11,
 11,
-11
+11,
+12
 ]
 },
 "gu-jungnang-r": {
@@ -390,7 +388,7 @@
 },
 "gu-mapo-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -406,7 +404,7 @@
 },
 "gu-nowon": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 51,
 51,
@@ -422,7 +420,7 @@
 },
 "gu-sdm-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -438,7 +436,7 @@
 },
 "gu-sdm-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -454,7 +452,7 @@
 },
 "gu-seocho": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 50,
 50,
@@ -470,7 +468,7 @@
 },
 "gu-seongdong-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -486,7 +484,7 @@
 },
 "gu-seongdong-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -502,7 +500,7 @@
 },
 "gu-songpa-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -518,7 +516,7 @@
 },
 "gu-songpa-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -533,11 +531,8 @@
 ]
 },
 "gu-yangcheon": {
-"alerted": "2026-12-16",
-"err": "ConnectTimeout: HTTPSConnectionPool(host='yangcheon.eminwon.seoul.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by Connec",
-"err_at": "2026-12-16",
-"fails": 2,
-"ok": "2026-12-15",
+"fails": 0,
+"ok": "2026-12-17",
 "rows": [
 50,
 50,
@@ -553,7 +548,7 @@
 },
 "gu-ydp-n": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -569,7 +564,7 @@
 },
 "gu-ydp-r": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 10,
 10,
@@ -584,10 +579,10 @@
 ]
 },
 "gu-yongsan-n": {
-"alerted": "2026-12-16",
+"alerted": "2026-12-17",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-"err_at": "2026-12-16",
-"fails": 83,
+"err_at": "2026-12-17",
+"fails": 84,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -604,9 +599,8 @@
 },
 "seoul-job-public": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
-88,
 88,
 91,
 88,
@@ -615,12 +609,13 @@
 84,
 79,
 82,
-84
+84,
+80
 ]
 },
 "seoul-notice": {
 "fails": 0,
-"ok": "2026-12-16",
+"ok": "2026-12-17",
 "rows": [
 100,
 100,
@@ -636,6 +631,12 @@
 }
 },
 "seen": {
+"02a89d706ea9f89c6193": {
+"d": "2026-12-17",
+"l": "https://www.gangseo.seoul.kr/gs040302/view?srchPage=&curPage=1&srchKey=&srchText=&mgtNo=69399",
+"s": "gu-gangseo-r",
+"t": "2027년도 서울특별시 강서구 공원녹지관리 공무직 채용 체력인증제 사전안내"
+},
 "030b9b9df1f7e85ac0ad": {
 "d": "2026-10-06",
 "l": "https://dongjak.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=29566&homepage_pbs_yn=Y&subCheck=Y",
@@ -707,6 +708,12 @@
 "l": "https://dongjak.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=29728&homepage_pbs_yn=Y&subCheck=Y",
 "s": "gu-dongjak",
 "t": "서달산 숲속작은도서관 위탁운영 모집 재공고"
+},
+"250bd59b62933982a269": {
+"d": "2026-12-17",
+"l": "https://job.seoul.go.kr/hmpg/rmim/pjmg/pjmgDetail.do?pbc_recmnt_mng_no=62B545D72DB304BAE063C0A8A0285E27",
+"s": "seoul-job-public",
+"t": "[동부공원여가센터] 2027년 동부공원여가센터 기간제노동자(공원관리)채용공고"
 },
 "2a3aa7b356f1aba76578": {
 "d": "2026-08-05",
@@ -1026,6 +1033,12 @@
 "s": "gu-nowon",
 "t": "서울특별시 노원구 시간선택제 임기제공무원(초안산 수국동산 정원조성 및 관리 분야) 채용 계획 공고"
 },
+"a2a2c139d337d55dc1e3": {
+"d": "2026-12-17",
+"l": "https://job.seoul.go.kr/hmpg/rmim/pjmg/pjmgDetail.do?pbc_recmnt_mng_no=62B285608FFC049CE063C0A8A0280A06",
+"s": "seoul-job-public",
+"t": "2027년 서부공원여가센터 기간제노동자 채용 공고"
+},
 "a361a9d476d6d6291135": {
 "d": "2026-11-25",
 "l": "http://yangcheon.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=48711&homepage_pbs_yn=Y&subCheck=Y",
@@ -1194,6 +1207,12 @@
 "s": "gu-jongno-n",
 "t": "서울특별시 종로구 소나무재선충병 방제명령 및 긴급 방제사업 시행 공고"
 },
+"d1b54c7d1487c6174493": {
+"d": "2026-12-17",
+"l": "http://nowon.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=24260&homepage_pbs_yn=Y&subCheck=Y",
+"s": "gu-nowon",
+"t": "2027년 노원구 공원녹지 유지관리 기간제근로자 채용공고(3차)"
+},
 "d2fe4ecd7c053228b680": {
 "d": "2026-08-06",
 "l": "https://www.gwanak.go.kr/site/gwanak/ex/bbsNew/List.do?typeCode=1",
@@ -1297,5 +1316,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-16T11:23:10+09:00"
+"updated_at": "2026-12-17T14:47:13+09:00"
 }
