@@ -1,5 +1,5 @@
 {
-"count": 116,
+"count": 117,
 "health": {
 "gu-ddm-n": {
 "fails": 0,
@@ -69,7 +69,7 @@
 "alerted": "2026-12-18",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-18",
-"fails": 26,
+"fails": 27,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -88,7 +88,7 @@
 "alerted": "2026-12-18",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-18",
-"fails": 26,
+"fails": 27,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -120,10 +120,8 @@
 ]
 },
 "gu-gangdong-n": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-18",
-"fails": 1,
-"ok": "2026-12-17",
+"fails": 0,
+"ok": "2026-12-18",
 "rows": [
 10,
 10,
@@ -138,10 +136,8 @@
 ]
 },
 "gu-gangdong-r": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
-"err_at": "2026-12-18",
-"fails": 1,
-"ok": "2026-12-17",
+"fails": 0,
+"ok": "2026-12-18",
 "rows": [
 10,
 10,
@@ -369,11 +365,11 @@
 "rows": [
 12,
 12,
-12,
 13,
 11,
 11,
 11,
+12,
 12,
 12,
 12
@@ -582,7 +578,7 @@
 "alerted": "2026-12-18",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-18",
-"fails": 86,
+"fails": 87,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -601,7 +597,6 @@
 "fails": 0,
 "ok": "2026-12-18",
 "rows": [
-88,
 87,
 88,
 84,
@@ -609,6 +604,7 @@
 82,
 84,
 80,
+87,
 87,
 87
 ]
@@ -1021,6 +1017,12 @@
 "s": "gu-sdm-n",
 "t": "서대문구 숲길 도로명 부여 및 도로구간 고시"
 },
+"98f1a7fac24b00bb2c36": {
+"d": "2026-12-18",
+"l": "https://www.ydp.go.kr/www/selectEminwonView.do?menuFlag=01&notAncmtMgtNo=40533&key=2851",
+"s": "gu-ydp-n",
+"t": "2026·2027년 소나무재선충병 방제사업 시행 공고"
+},
 "9994d62267fba4a005c6": {
 "d": "2026-08-12",
 "l": "https://www.sdm.go.kr/news/notice/notice.do",
@@ -1328,5 +1330,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-18T14:12:10+09:00"
+"updated_at": "2026-12-18T17:13:28+09:00"
 }
