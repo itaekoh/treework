@@ -2,10 +2,8 @@
 "count": 1550,
 "health": {
 "g2b-it": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoServc?serviceKey=5%2FkxQg",
-"err_at": "2026-12-17",
-"fails": 1,
-"ok": "2026-12-07",
+"fails": 0,
+"ok": "2026-12-18",
 "rows": [
 0,
 0,
@@ -20,10 +18,8 @@
 ]
 },
 "g2b-servc": {
-"err": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoServc?serviceKey=5%2FkxQg",
-"err_at": "2026-12-17",
-"fails": 1,
-"ok": "2026-12-07",
+"fails": 0,
+"ok": "2026-12-18",
 "rows": [
 0,
 0,
@@ -9340,5 +9336,5 @@
 "t": "`27~`28년 군인공제회C&C 전산시스템 통합유지보수 사업"
 }
 },
-"updated_at": "2026-12-17T14:42:06+09:00"
+"updated_at": "2026-12-18T14:06:10+09:00"
 }
