@@ -1,5 +1,5 @@
 {
-"count": 120,
+"count": 121,
 "health": {
 "gu-ddm-n": {
 "fails": 0,
@@ -69,7 +69,7 @@
 "alerted": "2026-12-21",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-21",
-"fails": 28,
+"fails": 29,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -88,7 +88,7 @@
 "alerted": "2026-12-21",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-21",
-"fails": 28,
+"fails": 29,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -120,9 +120,10 @@
 ]
 },
 "gu-gangdong-n": {
+"alerted": "2026-12-21",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
 "err_at": "2026-12-21",
-"fails": 1,
+"fails": 2,
 "ok": "2026-12-18",
 "rows": [
 10,
@@ -138,9 +139,10 @@
 ]
 },
 "gu-gangdong-r": {
+"alerted": "2026-12-21",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
 "err_at": "2026-12-21",
-"fails": 1,
+"fails": 2,
 "ok": "2026-12-18",
 "rows": [
 10,
@@ -172,7 +174,9 @@
 ]
 },
 "gu-gangseo-n": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -188,7 +192,9 @@
 ]
 },
 "gu-gangseo-r": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -316,7 +322,9 @@
 ]
 },
 "gu-jongno-n": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 20,
@@ -332,7 +340,9 @@
 ]
 },
 "gu-jongno-r": {
-"fails": 0,
+"err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -367,11 +377,11 @@
 "fails": 0,
 "ok": "2026-12-21",
 "rows": [
-12,
 13,
 11,
 11,
 11,
+12,
 12,
 12,
 12,
@@ -531,9 +541,10 @@
 ]
 },
 "gu-yangcheon": {
+"alerted": "2026-12-21",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='yangcheon.eminwon.seoul.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by Connec",
 "err_at": "2026-12-21",
-"fails": 1,
+"fails": 2,
 "ok": "2026-12-18",
 "rows": [
 50,
@@ -549,7 +560,9 @@
 ]
 },
 "gu-ydp-n": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=01&key=2851 (Caused by ConnectTimeoutError(<H",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -565,7 +578,9 @@
 ]
 },
 "gu-ydp-r": {
-"fails": 0,
+"err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=03&key=5286 (Caused by ConnectTimeoutError(<H",
+"err_at": "2026-12-21",
+"fails": 1,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -584,7 +599,7 @@
 "alerted": "2026-12-21",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-21",
-"fails": 88,
+"fails": 89,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -603,7 +618,6 @@
 "fails": 0,
 "ok": "2026-12-21",
 "rows": [
-88,
 84,
 79,
 82,
@@ -612,7 +626,8 @@
 87,
 87,
 87,
-86
+86,
+89
 ]
 },
 "seoul-notice": {
@@ -993,6 +1008,12 @@
 "s": "seoul-job-public",
 "t": "2026년 동부공원여가센터 임기제공무원(프로그램개발운영요원) 경력경쟁임용시험 공고"
 },
+"83cf4989d084734f3c2d": {
+"d": "2026-12-21",
+"l": "https://job.seoul.go.kr/hmpg/rmim/pjmg/pjmgDetail.do?pbc_recmnt_mng_no=631DF668ECA004ECE063C0A8A0281B74",
+"s": "seoul-job-public",
+"t": "[민간위탁] 한강북쪽생태공원(한강야생탐사센터, 난지생태습지원) 활동가 채용 공고"
+},
 "878dbb96e8ed1b273d68": {
 "d": "2026-08-27",
 "l": "https://www.yongsan.go.kr/portal/cmmn/file/fileDown.do?menuNo=200233&atchFileId=42f1318331d94edaacb6af9fbd86c2bc&fileSn=1",
@@ -1354,5 +1375,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-21T14:26:35+09:00"
+"updated_at": "2026-12-21T17:58:02+09:00"
 }
