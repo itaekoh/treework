@@ -1,5 +1,5 @@
 {
-"count": 122,
+"count": 124,
 "health": {
 "gu-ddm-n": {
 "fails": 0,
@@ -69,7 +69,7 @@
 "alerted": "2026-12-24",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=754&notAncmtSeCode=01",
 "err_at": "2026-12-24",
-"fails": 34,
+"fails": 35,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -88,7 +88,7 @@
 "alerted": "2026-12-24",
 "err": "HTTPError: 417 Client Error: Expectation Failed for url: https://www.ep.go.kr/www/selectEminwonList.do?key=748&notAncmtSeCode=02",
 "err_at": "2026-12-24",
-"fails": 34,
+"fails": 35,
 "ok": "2026-11-11",
 "rows": [
 10,
@@ -123,7 +123,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/01 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
 "err_at": "2026-12-24",
-"fails": 7,
+"fails": 8,
 "ok": "2026-12-18",
 "rows": [
 10,
@@ -142,7 +142,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(ho",
 "err_at": "2026-12-24",
-"fails": 7,
+"fails": 8,
 "ok": "2026-12-18",
 "rows": [
 10,
@@ -321,7 +321,7 @@
 "alerted": "2026-12-24",
 "err": "RuntimeError: 날짜 있는 목록 테이블을 찾지 못함 (구조 변경/AJAX 의심)",
 "err_at": "2026-12-24",
-"fails": 6,
+"fails": 7,
 "ok": "2026-12-21",
 "rows": [
 20,
@@ -340,7 +340,7 @@
 "alerted": "2026-12-24",
 "err": "RuntimeError: 날짜 있는 목록 테이블을 찾지 못함 (구조 변경/AJAX 의심)",
 "err_at": "2026-12-24",
-"fails": 6,
+"fails": 7,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -381,9 +381,9 @@
 12,
 12,
 12,
+13,
+13,
 12,
-13,
-13,
 12
 ]
 },
@@ -542,7 +542,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='yangcheon.eminwon.seoul.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by Connec",
 "err_at": "2026-12-24",
-"fails": 7,
+"fails": 8,
 "ok": "2026-12-18",
 "rows": [
 50,
@@ -561,7 +561,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=01&key=2851 (Caused by ConnectTimeoutError(<H",
 "err_at": "2026-12-24",
-"fails": 6,
+"fails": 7,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -580,7 +580,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectTimeout: HTTPSConnectionPool(host='www.ydp.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?menuFlag=03&key=5286 (Caused by ConnectTimeoutError(<H",
 "err_at": "2026-12-24",
-"fails": 6,
+"fails": 7,
 "ok": "2026-12-21",
 "rows": [
 10,
@@ -599,7 +599,7 @@
 "alerted": "2026-12-24",
 "err": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "err_at": "2026-12-24",
-"fails": 94,
+"fails": 95,
 "ok": "2026-10-14",
 "rows": [
 10,
@@ -620,14 +620,14 @@
 "rows": [
 87,
 87,
-87,
 86,
 89,
 88,
 92,
 83,
 84,
-86
+86,
+87
 ]
 },
 "seoul-notice": {
@@ -648,6 +648,12 @@
 }
 },
 "seen": {
+"000c4ac51cda946b2bdd": {
+"d": "2026-12-24",
+"l": "https://dobong.eminwon.seoul.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&jndinm=OfrNotAncmtEJB&context=NTIS&not_ancmt_mgt_no=49975&homepage_pbs_yn=Y&subCheck=Y",
+"s": "gu-dobong",
+"t": "2027년 유아숲체험원 정기이용기관 모집 공고"
+},
 "02a89d706ea9f89c6193": {
 "d": "2026-12-17",
 "l": "https://www.gangseo.seoul.kr/gs040302/view?srchPage=&curPage=1&srchKey=&srchText=&mgtNo=69399",
@@ -791,6 +797,12 @@
 "l": "https://www.gwangjin.go.kr/portal/bbs/B0000378/view.do?notAncmtMgtNo=17272&menuNo=200192&pageIndex=1",
 "s": "gu-gwangjin-n",
 "t": "2026년 소나무재선충병(예방나무주사) 방제 공고"
+},
+"38ddca550c54c2598d6d": {
+"d": "2026-12-24",
+"l": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do",
+"s": "gu-sdm-r",
+"t": "2027년 푸른도시과 기간제근로자 채용 최종결과 공고"
 },
 "3aad29b4207b249b03b4": {
 "d": "2026-08-04",
@@ -1381,5 +1393,5 @@
 "t": "서울특별시 중구 임기제공무원 채용시험 최종합격자 공고(SNS구정홍보 전문요원, 언론홍보, 정책홍보, 주민소통활성화, 법무행정, 도시계획, 운동처방사)"
 }
 },
-"updated_at": "2026-12-24T15:04:15+09:00"
+"updated_at": "2026-12-24T17:57:53+09:00"
 }
